@@ -1,20 +1,20 @@
 {
-  "name": "kopf",
-  "package": "kopf",
-  "version": "1.0.0",
-  "title": "مكتبة kopf — مكتبة kopf للغة APL للغة APL",
-  "description": "مكتبة kopf للغة APL. كلمات عربية للغة APL تلف حزمة kopf.",
-  "entry": "kopf_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "kopf"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "kopf"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-kopf"
+ "name": "kopf",
+ "package": "kopf",
+ "version": "1.0.0",
+ "title": "مكتبة kopf للغة APL",
+ "description": "مكتبة kopf للغة APL. كلمات عربية للغة APL تلف حزمة kopf.",
+ "entry": "kopf_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "kopf"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "kopf"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-kopf"
 }
